@@ -10,7 +10,8 @@ Entry for the make.fun bounty "The Cat Clearly Did Not Knock Over That Mug".
 1024x1024 picture to `/output/entry.png`: an orange tabby sitting tall
 with wide innocent eyes and neatly folded paws, beside a teal coffee
 mug lying on its side, its spill still spreading across the table --
-complete with one faint paw print in the coffee. The cat has no
+complete with one faint paw print in the coffee and a drip still
+escaping the rim. The cat, paws folded and eyes wide, has no
 comment at this time.
 
 Rendered at 2x and downsampled for smooth edges; fully deterministic,
